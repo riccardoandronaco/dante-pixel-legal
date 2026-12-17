@@ -2,7 +2,7 @@
 
 **Dante Pixel: Fuga dall'Inferno**
 
-Ultimo aggiornamento / Last updated: **4 dicembre 2026 / December 4, 2026**
+Ultimo aggiornamento / Last updated: **17 dicembre 2026 / December 17, 2026**
 
 ## Italiano
 
@@ -97,10 +97,10 @@ nome di classifica.
 
 ### 10. Link esterni
 
-Il pulsante di supporto apre servizi esterni PayPal e Revolut. Le eventuali
-donazioni sono gestite direttamente da quei servizi, non dal gioco. Le
-informative e le condizioni dei rispettivi fornitori si applicano quando
-l'utente apre tali pagine.
+Il pulsante contatti apre l'applicazione email predefinita con l'indirizzo
+dello sviluppatore. Il gioco non invia messaggi automaticamente e non tratta
+il contenuto delle eventuali email; si applicano le informative del servizio
+email scelto dall'utente.
 
 ### 11. Sicurezza
 
@@ -202,9 +202,10 @@ leaderboard name.
 
 ### 10. External links
 
-The support button opens external PayPal and Revolut pages. Donations are
-handled directly by those services, not by the game. Their privacy notices and
-terms apply when users open them.
+The contact button opens the default email application with the developer's
+address. The game does not send messages automatically or process the contents
+of any email; the privacy policy of the email service chosen by the user
+applies.
 
 ### 11. Security
 
